@@ -1,50 +1,5 @@
 [
   {
-    "id": "evento-atlanta-hawks-milwaukee-bucks-nba-03-ingles",
-    "name": "[12:00 PM] Atlanta Hawks vs Milwaukee Bucks (NBA 03 Inglés)",
-    "category": "EVENTOS DEL DIA - PPV",
-    "type": "hls",
-    "urls": [
-      "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA%2Fc3RyZWFtPW5iYTAz&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
-    ]
-  },
-  {
-    "id": "evento-cleveland-cavaliers-la-clippers-nba-02-ingles",
-    "name": "[12:00 PM] Cleveland Cavaliers vs LA Clippers (NBA 02 Inglés)",
-    "category": "EVENTOS DEL DIA - PPV",
-    "type": "hls",
-    "urls": [
-      "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA%2Fc3RyZWFtPW5iYTAy&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
-    ]
-  },
-  {
-    "id": "evento-indiana-pacers-orlando-magic-nba-04-ingles",
-    "name": "[12:00 PM] Indiana Pacers vs Orlando Magic (NBA 04 Inglés)",
-    "category": "EVENTOS DEL DIA - PPV",
-    "type": "hls",
-    "urls": [
-      "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA%2Fc3RyZWFtPW5iYTA0&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
-    ]
-  },
-  {
-    "id": "evento-minnesota-timberwolves-denver-nuggets-nba-05-ingles",
-    "name": "[01:00 PM] Minnesota Timberwolves vs Denver Nuggets (NBA 05 Inglés)",
-    "category": "EVENTOS DEL DIA - PPV",
-    "type": "hls",
-    "urls": [
-      "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA%2Fc3RyZWFtPW5iYTA1&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
-    ]
-  },
-  {
-    "id": "evento-sacramento-kings-brooklyn-nets-nba-06-ingles",
-    "name": "[03:00 PM] Sacramento Kings vs Brooklyn Nets (NBA 06 Inglés)",
-    "category": "EVENTOS DEL DIA - PPV",
-    "type": "hls",
-    "urls": [
-      "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09bmJhMDY%3D&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
-    ]
-  },
-  {
     "id": "evento-new-orleans-pelicans-los-angeles-lakers-nba-07-ingles",
     "name": "[05:00 PM] New Orleans Pelicans vs Los Angeles Lakers (NBA 07 Inglés)",
     "category": "EVENTOS DEL DIA - PPV",
@@ -63,12 +18,30 @@
     ]
   },
   {
+    "id": "evento-calgary-flames-winnipeg-jets-disneyplus-espanol",
+    "name": "[05:00 PM] Calgary Flames vs Winnipeg Jets (Disney+ Español)",
+    "category": "EVENTOS DEL DIA - PPV",
+    "type": "hls",
+    "urls": [
+      "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA%2Fc3RyZWFtPWRpc25leTM%3D&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
+    ]
+  },
+  {
     "id": "evento-cincinnati-bengals-baltimore-ravens-espn5-espanol",
     "name": "[05:15 PM] Cincinnati Bengals vs Baltimore Ravens (ESPN5 Español)",
     "category": "EVENTOS DEL DIA - PPV",
     "type": "hls",
     "urls": [
       "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA%2Fc3RyZWFtPWVzcG41&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
+    ]
+  },
+  {
+    "id": "evento-cincinnati-bengals-baltimore-ravens-disneyplus-espanol",
+    "name": "[05:15 PM] Cincinnati Bengals vs Baltimore Ravens (Disney+ Español)",
+    "category": "EVENTOS DEL DIA - PPV",
+    "type": "hls",
+    "urls": [
+      "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA%2Fc3RyZWFtPWRpc25leTI%3D&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
     ]
   },
   {
@@ -87,6 +60,15 @@
     "type": "hls",
     "urls": [
       "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09bmJhMDk%3D&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
+    ]
+  },
+  {
+    "id": "evento-dallas-stars-new-york-rangers-disneyplus-espanol",
+    "name": "[06:00 PM] Dallas Stars vs New York Rangers (Disney+ Español)",
+    "category": "EVENTOS DEL DIA - PPV",
+    "type": "hls",
+    "urls": [
+      "https://api.swiftstv.com/v1/play.m3u8?embed=https%3A%2F%2Ftudeporteshoy.xyz%2Fembed%2Feventos.html%3Fr%3DaHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA%2Fc3RyZWFtPWRpc25leTQ%3D&referer=https%3A%2F%2Ftudeporteshoy.xyz%2F"
     ]
   }
 ]
